@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../css/style.css" />
+    <title>Rider 69</title>
+
+    <style type="text/tailwindcss">
+      @theme {
+        --color-dark: #2b2d42;
+        --color-light: #8d99ae;
+        --color-white: #edf2f4;
+        --color-red: #ef233c;
+        --color-dark-red: #d90429;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div id="navbar"></div>
+
+    <!-- <section class="bg-white">
+      <div class="container mx-auto px-6">
+        <div class="slide relative">
+          <img src="../img/forza350/Banner-forza.jpg" alt="" />
+
+          <div class="overlay absolute inset-0">
+            <div
+              class="container absolute left-4 bottom-5 mx-auto px-6 flex items-center"
+            >
+              <h1
+                class="text-2xl md:text-3xl lg:text-4xl font-bold text-white mb-4"
+              >
+                New Forza350 |
+              </h1>
+
+              <p class="text-lg md:text-xl text-white mb-0 max-w-lg">
+                start 185,340 THB*ราคาเเนะนำ
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="container mx-auto p-6 bg-light items-center justify-center">
+        <div class="mb-12 text-center">
+          <h1 class="text-5xl font-black text-dark">Color</h1>
+        </div>
+
+        <div class="grid lg:grid-cols-2 gap-12 items-center">
+
+          <div class="bg-zinc-100 rounded-3xl p-10">
+            <img
+              id="bikeImage"
+              src="../img/forza350/Forza350-MATTE-BOULEVARD.png"
+              class="w-full object-contain transition-all duration-500"
+            />
+          </div>
+
+          
+          <div class="flex flex-col gap-6">
+            <span
+              id="colorName"
+              class="bg-red text-white px-4 py-2 rounded-full w-fit"
+            >
+              MATTE BOULEVARD
+            </span>
+
+            <h1 class="text-6xl font-black text-dark">Forza350</h1>
+
+            <p class="text-lg text-zinc-600">Choose your favorite color</p>
+
+            
+            <div class="flex gap-4 mt-4">
+              
+              <button
+                class="color-btn w-12 h-12 rounded-full bg-gradient-to-r from-black to-red-500 border-4 border-white shadow-lg hover:scale-110 transition"
+                data-image="../img/forza350/Forza350-MATTE-BOULEVARD.png"
+                data-color="MATTE BOULEVARD"
+              ></button>
+
+             
+              <button
+                class="color-btn w-12 h-12 rounded-full bg-red-600 border-4 border-white shadow-lg hover:scale-110 transition"
+                data-image="../img/forza350/Forza350-SOLAR-_RED_.png"
+                data-color="SOLAR RED"
+              ></button>
+
+             
+              <button
+                class="color-btn w-12 h-12 rounded-full bg-gray-400 border-4 border-zinc-300 shadow-lg hover:scale-110 transition"
+                data-image="../img/forza350/Forza350-STORMY-_GREY_.png"
+                data-color="STORMY GREY"
+              ></button>
+              <button
+                class="color-btn w-12 h-12 rounded-full bg-black border-4 border-zinc-300 shadow-lg hover:scale-110 transition"
+                data-image="../img/forza350/Forza350-ECLIPSE-_BLACK_.png"
+                data-color="ECLIPSE BLACK"
+              ></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="container mx-auto p-6  mt-10">
+        
+        <div class="mb-12 text-center">
+          <h1 class="text-5xl font-black text-dark">Specification</h1>
+
+          <p class="text-zinc-500 mt-4 text-lg">
+            Technical details and performance
+          </p>
+        </div>
+
+        
+        <div
+          class="bg-white rounded-3xl shadow-xl overflow-hidden border border-zinc-200"
+        >
+          <div class="grid grid-cols-1 md:grid-cols-2">
+            
+
+            <div class="border-b md:border-b-0 md:border-r border-zinc-200">
+              <div
+                class="flex items-center justify-between px-8 py-6 hover:bg-zinc-50 transition"
+              >
+                <span class="text-zinc-500 font-medium"> Engine </span>
+
+                <span class="font-bold text-dark text-right">
+                  329.6 cc Liquid-cooled
+                </span>
+              </div>
+
+              <div
+                class="flex items-center justify-between px-8 py-6 border-t border-zinc-200 hover:bg-zinc-50 transition"
+              >
+                <span class="text-zinc-500 font-medium"> Power </span>
+
+                <span class="font-bold text-dark"> 29.2 hp </span>
+              </div>
+
+              <div
+                class="flex items-center justify-between px-8 py-6 border-t border-zinc-200 hover:bg-zinc-50 transition"
+              >
+                <span class="text-zinc-500 font-medium"> Torque </span>
+
+                <span class="font-bold text-dark"> 31.9 Nm </span>
+              </div>
+            </div>
+
+            
+
+            <div>
+              <div
+                class="flex items-center justify-between px-8 py-6 hover:bg-zinc-50 transition"
+              >
+                <span class="text-zinc-500 font-medium"> Fuel System </span>
+
+                <span class="font-bold text-dark"> PGM-FI </span>
+              </div>
+
+              <div
+                class="flex items-center justify-between px-8 py-6 border-t border-zinc-200 hover:bg-zinc-50 transition"
+              >
+                <span class="text-zinc-500 font-medium"> Transmission </span>
+
+                <span class="font-bold text-dark"> CVT Automatic </span>
+              </div>
+
+              <div
+                class="flex items-center justify-between px-8 py-6 border-t border-zinc-200 hover:bg-zinc-50 transition"
+              >
+                <span class="text-zinc-500 font-medium"> Weight </span>
+
+                <span class="font-bold text-dark"> 182 KG </span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section> -->
+
+    <section id="detailContainer"></section>
+    <div id="footer"></div>
+    <script src="../js/layout.js"></script>
+    <script src="../js/nav.js"></script>
+    <script src="../js/product.js"></script>
+    <script src="../js/data.js"></script>
+    <script src="../js/detail.js"></script>
+  </body>
+</html>

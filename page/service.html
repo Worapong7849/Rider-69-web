@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../css/style.css" />
+    <title>Rider 69</title>
+
+    <style type="text/tailwindcss">
+      @theme {
+        --color-dark: #2b2d42;
+        --color-light: #8d99ae;
+        --color-white: #edf2f4;
+        --color-red: #ef233c;
+        --color-dark-red: #d90429;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div id="navbar"></div>
+
+    <section class="bg-white py-20">
+      <!-- Hero -->
+      <div class="relative h-[500px] overflow-hidden">
+        <img src="../img/repair-shop.jpg" class="w-full h-full object-cover" />
+
+        <!-- Overlay -->
+        <div class="absolute inset-0 bg-black/60"></div>
+
+        <!-- Content -->
+        <div
+          class="absolute inset-0 flex flex-col items-center justify-center text-center px-6"
+        >
+          <h1
+            class="text-5xl md:text-7xl font-black text-white mb-6 tracking-wide"
+          >
+            Our Services
+          </h1>
+
+          <p class="text-lg md:text-2xl text-zinc-200 max-w-2xl">
+            Premium motorcycle services with professional technicians and modern
+            equipment.
+          </p>
+        </div>
+      </div>
+
+      <!-- Services -->
+      <div class="container mx-auto px-6 py-20">
+        <!-- Title -->
+        <div class="text-center mb-16">
+          <h2 class="text-5xl font-black text-dark">What We Offer</h2>
+
+          <p class="text-light text-lg mt-4">
+            Complete care for your motorcycle
+          </p>
+        </div>
+
+        <!-- Service Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <!-- Card -->
+          <div
+            class="group bg-white rounded-3xl p-8 shadow-lg border border-zinc-100 hover:-translate-y-3 hover:shadow-2xl transition duration-500"
+          >
+            <div
+              class="w-20 h-20 rounded-2xl bg-red/10 flex items-center justify-center mb-6 group-hover:bg-red transition duration-300"
+            >
+              <i
+                class="fa-solid fa-screwdriver-wrench text-4xl text-red group-hover:text-white transition"
+              ></i>
+            </div>
+
+            <h3 class="text-2xl font-bold text-dark mb-4">Maintenance</h3>
+
+            <p class="text-zinc-600 leading-relaxed">
+              Complete motorcycle maintenance with certified technicians and
+              genuine parts.
+            </p>
+          </div>
+
+          <!-- Card -->
+          <div
+            class="group bg-white rounded-3xl p-8 shadow-lg border border-zinc-100 hover:-translate-y-3 hover:shadow-2xl transition duration-500"
+          >
+            <div
+              class="w-20 h-20 rounded-2xl bg-red/10 flex items-center justify-center mb-6 group-hover:bg-red transition duration-300"
+            >
+              <i
+                class="fa-solid fa-gauge-high text-4xl text-red group-hover:text-white transition"
+              ></i>
+            </div>
+
+            <h3 class="text-2xl font-bold text-dark mb-4">Engine Tuning</h3>
+
+            <p class="text-zinc-600 leading-relaxed">
+              Improve performance and riding experience with advanced tuning
+              systems.
+            </p>
+          </div>
+
+          <!-- Card -->
+          <div
+            class="group bg-white rounded-3xl p-8 shadow-lg border border-zinc-100 hover:-translate-y-3 hover:shadow-2xl transition duration-500"
+          >
+            <div
+              class="w-20 h-20 rounded-2xl bg-red/10 flex items-center justify-center mb-6 group-hover:bg-red transition duration-300"
+            >
+              <i
+                class="fa-solid fa-oil-can text-4xl text-red group-hover:text-white transition"
+              ></i>
+            </div>
+
+            <h3 class="text-2xl font-bold text-dark mb-4">Oil Change</h3>
+
+            <p class="text-zinc-600 leading-relaxed">
+              Premium oil replacement service for smoother and safer riding.
+            </p>
+          </div>
+
+          <!-- Card -->
+          <div
+            class="group bg-white rounded-3xl p-8 shadow-lg border border-zinc-100 hover:-translate-y-3 hover:shadow-2xl transition duration-500"
+          >
+            <div
+              class="w-20 h-20 rounded-2xl bg-red/10 flex items-center justify-center mb-6 group-hover:bg-red transition duration-300"
+            >
+              <i
+                class="fa-solid fa-circle-radiation text-4xl text-red group-hover:text-white transition"
+              ></i>
+            </div>
+
+            <h3 class="text-2xl font-bold text-dark mb-4">Brake Service</h3>
+
+            <p class="text-zinc-600 leading-relaxed">
+              Brake inspection and ABS system service for maximum safety.
+            </p>
+          </div>
+
+          <!-- Card -->
+          <div
+            class="group bg-white rounded-3xl p-8 shadow-lg border border-zinc-100 hover:-translate-y-3 hover:shadow-2xl transition duration-500"
+          >
+            <div
+              class="w-20 h-20 rounded-2xl bg-red/10 flex items-center justify-center mb-6 group-hover:bg-red transition duration-300"
+            >
+              <i
+                class="fa-solid fa-soap text-4xl text-red group-hover:text-white transition"
+              ></i>
+            </div>
+
+            <h3 class="text-2xl font-bold text-dark mb-4">Bike Spa</h3>
+
+            <p class="text-zinc-600 leading-relaxed">
+              Professional cleaning and coating service for showroom-quality
+              finish.
+            </p>
+          </div>
+
+          <!-- Card -->
+          <div
+            class="group bg-white rounded-3xl p-8 shadow-lg border border-zinc-100 hover:-translate-y-3 hover:shadow-2xl transition duration-500"
+          >
+            <div
+              class="w-20 h-20 rounded-2xl bg-red/10 flex items-center justify-center mb-6 group-hover:bg-red transition duration-300"
+            >
+              <i
+                class="fa-solid fa-truck-fast text-4xl text-red group-hover:text-white transition"
+              ></i>
+            </div>
+
+            <h3 class="text-2xl font-bold text-dark mb-4">Emergency Support</h3>
+
+            <p class="text-zinc-600 leading-relaxed">
+              Fast roadside assistance and emergency motorcycle support service.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div id="footer"></div>
+    <script src="../js/layout.js"></script>
+    <script src="../js/nav.js"></script>
+  </body>
+</html>

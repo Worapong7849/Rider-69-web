@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="../css/style.css" />
+
+    <title>Contact | Rider 69</title>
+
+    <style type="text/tailwindcss">
+      @theme {
+        --color-dark: #2b2d42;
+        --color-light: #8d99ae;
+        --color-white: #edf2f4;
+        --color-red: #ef233c;
+        --color-dark-red: #d90429;
+      }
+    </style>
+  </head>
+
+  <body class="bg-white">
+    <!-- Navbar -->
+    <div id="navbar"></div>
+
+    <!-- Hero -->
+    <section class="relative h-[450px] overflow-hidden">
+      <img src="../img/contact-banner.jpg" class="w-full h-full object-cover" />
+
+      <div class="absolute inset-0 bg-black/60"></div>
+
+      <div
+        class="absolute inset-0 flex flex-col items-center justify-center text-center px-6"
+      >
+        <h1 class="text-5xl md:text-6xl font-black text-white mb-4">
+          Contact Us
+        </h1>
+
+        <p class="text-white/80 text-lg max-w-2xl">
+          Have questions about motorcycles, services, or test rides? Our team is
+          ready to help you.
+        </p>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="py-20">
+      <div
+        class="container mx-auto px-6 grid lg:grid-cols-2 gap-12 items-start"
+      >
+        <!-- Contact Info -->
+        <div>
+          <span
+            class="bg-red/10 text-red px-4 py-2 rounded-full text-sm font-semibold"
+          >
+            GET IN TOUCH
+          </span>
+
+          <h2 class="text-5xl font-black text-dark mt-6 mb-6">
+            Let's Talk About Your Next Ride
+          </h2>
+
+          <p class="text-zinc-600 leading-relaxed mb-10">
+            Whether you're looking for your dream bike, maintenance service, or
+            expert advice, Rider 69 is here for you.
+          </p>
+
+          <!-- Info Cards -->
+          <div class="space-y-6">
+            <!-- Address -->
+            <div
+              class="flex items-start gap-5 bg-zinc-100 p-6 rounded-3xl hover:-translate-y-1 transition"
+            >
+              <div
+                class="w-14 h-14 rounded-2xl bg-red text-white flex items-center justify-center text-xl"
+              >
+                <i class="fa-solid fa-location-dot"></i>
+              </div>
+
+              <div>
+                <h3 class="text-xl font-bold text-dark">Address</h3>
+
+                <p class="text-zinc-600 mt-2">Bangkok, Thailand 10200</p>
+              </div>
+            </div>
+
+            <!-- Phone -->
+            <div
+              class="flex items-start gap-5 bg-zinc-100 p-6 rounded-3xl hover:-translate-y-1 transition"
+            >
+              <div
+                class="w-14 h-14 rounded-2xl bg-red text-white flex items-center justify-center text-xl"
+              >
+                <i class="fa-solid fa-phone"></i>
+              </div>
+
+              <div>
+                <h3 class="text-xl font-bold text-dark">Phone</h3>
+
+                <p class="text-zinc-600 mt-2">+66 99 999 9999</p>
+              </div>
+            </div>
+
+            <!-- Email -->
+            <div
+              class="flex items-start gap-5 bg-zinc-100 p-6 rounded-3xl hover:-translate-y-1 transition"
+            >
+              <div
+                class="w-14 h-14 rounded-2xl bg-red text-white flex items-center justify-center text-xl"
+              >
+                <i class="fa-solid fa-envelope"></i>
+              </div>
+
+              <div>
+                <h3 class="text-xl font-bold text-dark">Email</h3>
+
+                <p class="text-zinc-600 mt-2">rider69@email.com</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Contact Form -->
+        <div class="bg-zinc-100 rounded-[40px] p-8 md:p-10 shadow-xl">
+          <h3 class="text-3xl font-black text-dark mb-8">Send Message</h3>
+
+          <form class="space-y-6">
+            <!-- Name -->
+            <div>
+              <label class="block text-dark font-semibold mb-3">
+                Full Name
+              </label>
+
+              <input
+                type="text"
+                placeholder="Enter your name"
+                class="w-full bg-white px-5 py-4 rounded-2xl border border-zinc-200 outline-none focus:border-red transition"
+              />
+            </div>
+
+            <!-- Email -->
+            <div>
+              <label class="block text-dark font-semibold mb-3">
+                Email Address
+              </label>
+
+              <input
+                type="email"
+                placeholder="Enter your email"
+                class="w-full bg-white px-5 py-4 rounded-2xl border border-zinc-200 outline-none focus:border-red transition"
+              />
+            </div>
+
+            <!-- Subject -->
+            <div>
+              <label class="block text-dark font-semibold mb-3">
+                Subject
+              </label>
+
+              <input
+                type="text"
+                placeholder="Subject"
+                class="w-full bg-white px-5 py-4 rounded-2xl border border-zinc-200 outline-none focus:border-red transition"
+              />
+            </div>
+
+            <!-- Message -->
+            <div>
+              <label class="block text-dark font-semibold mb-3">
+                Message
+              </label>
+
+              <textarea
+                rows="6"
+                placeholder="Write your message..."
+                class="w-full bg-white px-5 py-4 rounded-2xl border border-zinc-200 outline-none focus:border-red transition resize-none"
+              ></textarea>
+            </div>
+
+            <!-- Button -->
+            <button
+              type="submit"
+              class="bg-red text-white px-8 py-4 rounded-2xl font-bold hover:bg-dark-red hover:scale-105 transition duration-300"
+            >
+              Send Message
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Map -->
+    <section class="pb-20">
+      <div class="container mx-auto px-6">
+        <div class="overflow-hidden rounded-[40px] shadow-xl">
+          <iframe
+            src="https://maps.google.com/maps?q=bangkok&t=&z=13&ie=UTF8&iwloc=&output=embed"
+            class="w-full h-[450px]"
+            allowfullscreen=""
+            loading="lazy"
+          ></iframe>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <div id="footer"></div>
+
+    <script src="../js/layout.js"></script>
+    <script src="../js/nav.js"></script>
+  </body>
+</html>
